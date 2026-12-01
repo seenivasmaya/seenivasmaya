@@ -68,7 +68,6 @@
 
 - Advanced embedded firmware (interrupts, timers, low-power design)
 - Wireless communication protocols
-- VLSI design fundamentals
 - Software development practices (version control, documentation)
 
 ---
