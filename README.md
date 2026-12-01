@@ -1,161 +1,188 @@
+
 <div align="center">
 
 # Seenivasa Maya K
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F6B4F&center=true&vCenter=true&width=620&lines=ECE+Student+%7C+Embedded+Systems;Building+IoT+%26+wireless+hardware;Designing+PCBs+in+Altium+%26+KiCad;Open+to+internships+%F0%9F%9A%80" alt="typing intro" />
+### Electronics & Communication Engineering Undergraduate
+
+**Embedded Systems | IoT | Wireless Communication | PCB Design | Software Development**
 
 ![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-2F6B4F?style=flat-square)
 ![IoT](https://img.shields.io/badge/IoT-C77B30?style=flat-square)
 ![PCB Design](https://img.shields.io/badge/PCB_Design-5B6B5F?style=flat-square)
-![Wireless](https://img.shields.io/badge/Wireless_Communication-314CB0?style=flat-square)
+![Wireless Communication](https://img.shields.io/badge/Wireless_Communication-314CB0?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-4169A1?style=flat-square)
+
+[LinkedIn](https://www.linkedin.com/in/seenivasa-maya-k-813217355/) • [Email](mailto:seenivasmaya@gmail.com) • [Portfolio](https://seenivasmaya.github.io/)
 
 </div>
 
 ---
 
-## 📟 Datasheet
+## Engineering Profile
 
-| Parameter | Specification |
-|---|---|
-| **Part name** | Seenivasa Maya K |
-| **Package** | B.E. Electronics & Communication Engineering, 2024–2028 |
+| Category | Details |
+|:---|:---|
+| **Name** | Seenivasa Maya K |
+| **Degree** | B.E. Electronics & Communication Engineering |
 | **Institution** | Sri Shakthi Institute of Engineering and Technology |
+| **Graduation** | 2028 |
 | **CGPA** | 7.75 |
-| **Core** | ESP32 · STM32 · Arduino |
-| **Wireless** | LoRa · BLE · Wi-Fi · ESP-NOW |
-| **Sensors worked with** | IMU · pulse oximeter · GPS |
-| **Design tools** | Altium Designer · KiCad · Proteus · MATLAB |
-| **Operating mode** | Open to internships and entry-level roles in core electronics and embedded systems |
+| **Microcontrollers** | ESP32, STM32, Arduino |
+| **Wireless Technologies** | LoRa, BLE, Wi-Fi, ESP-NOW |
+| **Design Tools** | Altium Designer, KiCad, Proteus |
+| **Engineering Software** | MATLAB, Arduino IDE, STM32CubeIDE |
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm an ECE undergraduate who enjoys turning ideas into working hardware, from the circuit and PCB to the firmware and the wireless link.
+I'm an Electronics and Communication Engineering undergraduate interested in developing practical engineering solutions through embedded systems, hardware design, wireless communication, and software development.
 
-- Hands-on with microcontrollers, embedded programming, IoT, wireless communication, and PCB design
-- Interested in hardware-software integrated systems
-- Building a career in core electronics and embedded systems
+My interests extend from circuit design and PCB development to microcontroller programming, sensor integration, and wireless connectivity.
 
-```text
-   sensor ──► MCU ──► radio ──► cloud / receiver
-     │         │        │
-   data     firmware   LoRa · BLE · Wi-Fi · ESP-NOW
-```
+- Hands-on experience with ESP32, STM32, and Arduino platforms.
+- Interested in embedded firmware and hardware-software integration.
+- Experience with PCB design, circuit simulation, and sensor interfacing.
+- Exploring wireless communication and IoT-based engineering applications.
+- Open to internship opportunities in core electronics, embedded systems, and related software development fields.
 
 ---
 
-## 🧰 Technical Skills
+## Technical Skills
 
-- **Programming:** C, Embedded C
-- **Microcontrollers:** ESP32, STM32, Arduino
-- **PCB Design:** Altium Designer, KiCad
-- **Tools:** Arduino IDE, STM32CubeIDE, MATLAB, Proteus, VS Code, Git, GitHub
-- **Protocols:** LoRa (SX1278), Wi-Fi, BLE, ESP-NOW
-- **Areas:** Embedded Systems, IoT, Wireless Communication, Sensor Interfacing, Digital Electronics
+### Programming
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat-square)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,arduino,vscode,git,github,matlab&theme=light" />
+### Microcontrollers & Embedded Platforms
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+### PCB Design & Simulation
+![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+![Proteus](https://img.shields.io/badge/Proteus-0078D4?style=flat-square)
+
+### Development & Engineering Tools
+![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
+![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### Wireless Communication & Protocols
+
+- LoRa – SX1278 (433 MHz)
+- Wi-Fi
+- Bluetooth Low Energy (BLE)
+- ESP-NOW
+
+### Technical Areas
+
+- Embedded Systems & Firmware Development
+- Internet of Things (IoT)
+- Wireless Communication Systems
+- PCB Design & Fabrication
+- Sensor Interfacing
+- Digital Electronics
+
+---
+
+## Selected Projects
+
+### 01. LoRa-Based Soldier Health and Position Monitoring System
+
+An embedded wireless monitoring system focused on collecting health-related sensor information, motion data, and geographical position and transmitting the information over a LoRa communication link.
+
+**Key Components**
+- MAX30102 – Pulse oximeter sensor
+- MPU6050 – Motion sensing
+- NEO-6M – GPS receiver
+- SX1278 – LoRa wireless communication
+
+**System Architecture**
+- STM32-based transmitter
+- ESP32-based receiver
+- LoRa communication at 433 MHz
+
+**Technologies:** Embedded C, STM32, ESP32, LoRa, GPS, Sensor Interfacing.
+
+---
+
+### 02. ESP32 Smart Controller with Wireless Relay Hubs
+
+An ESP32-based universal controller designed to integrate appliance and media-device control through multiple wireless communication interfaces.
+
+**Key Features**
+- OLED-based menu navigation.
+- Bluetooth Low Energy HID remote functionality.
+- Infrared code learning and transmission.
+- Wi-Fi-based control.
+- ESP-NOW wireless relay hubs.
+- Room-based relay naming and control, designed to support up to 15 relays per hub.
+
+**Technologies:** ESP32, Arduino IDE, ESP-NOW, BLE HID, IRremote, Wi-Fi, OLED.
+
+---
+
+*Project repositories, firmware, circuit diagrams, hardware photographs, and testing documentation will be linked as they are published.*
+
+---
+
+## Education
+
+**B.E. – Electronics and Communication Engineering**  
+Sri Shakthi Institute of Engineering and Technology  
+2024 – 2028 | CGPA: 7.75
+
+**Higher Secondary Education – Computer Science**  
+PM Shri Kendriya Vidyalaya  
+2023 – 2024 | 66.8%
+
+---
+
+## Certifications
+
+- Internet of Things – NPTEL
+- PCB Design & Embedded Design – Altium
+
+---
+
+## Currently Learning
+
+- Advanced Embedded Firmware Development
+- Microcontroller Peripherals, Interrupts and Timers
+- Wireless Communication Protocols
+- VLSI Design Fundamentals
+- Software Development & Version Control
+
+---
+
+## Connect With Me
+
+<p align="left">
+<a href="mailto:seenivasmaya@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/seenivasa-maya-k-813217355/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/seenivasmaya">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 </p>
 
----
+**Portfolio:** [seenivasmaya.github.io](https://seenivasmaya.github.io/)
 
-## 🔧 Projects
-
-### 1. LoRa-Based Soldier Health and Position Monitoring System
-An embedded wireless system that collects health, motion, and position data and sends it over LoRa.
-
-- Health sensing with MAX30102, motion monitoring with MPU6050, GPS tracking with NEO-6M
-- Transmitter and receiver architecture over LoRa
-- **Tech:** STM32, ESP32, LoRa SX1278 (433 MHz)
-- **Status:** 🚧 *(add: prototype / completed)*
-- **Repo:** *coming soon*
-
-### 2. ESP32 Smart Controller with Wireless Relay Hubs
-A universal controller for appliances and media devices over several wireless interfaces.
-
-- OLED menu interface, BLE HID remote, IR code learning, and Wi-Fi control
-- ESP-NOW relay hubs, up to 15 relays per hub with room-based naming
-- **Tech:** ESP32, ESP-NOW, BLE HID, IRremote, Wi-Fi, OLED
-- **Status:** 🚧 *(add: prototype / completed)*
-- **Repo:** *coming soon*
-
-<!-- TODO: add a photo, block diagram or schematic for each project, plus one measured result (range, response time, etc.) -->
+**Location:** Tirunelveli, Tamil Nadu, India
 
 ---
 
-## 📂 Featured Repositories
-🚧 *Coming soon. Code, schematics, and documentation will be linked here.*
+<div align="center">
 
----
+*Engineering ideas into practical solutions.*
 
-## 📸 Hardware Gallery
-🚧 *Coming soon. Photos of prototypes, breadboards, and PCBs.*
-
----
-
-## 📐 Schematics & PCB Layouts
-🚧 *Coming soon. Altium and KiCad designs.*
-
----
-
-## 💼 Experience & Internships
-🚧 *Coming soon.*
-
----
-
-## 🏆 Achievements & Participation
-🚧 *Coming soon. Hackathons, competitions, workshops, paper presentations.*
-
----
-
-## 🎓 Education
-
-- **B.E. Electronics and Communication Engineering**, Sri Shakthi Institute of Engineering and Technology, 2024–2028, CGPA 7.75
-- **Higher Secondary (Computer Science)**, PM Shri Kendriya Vidyalaya, 2023–2024, 66.8%
-
----
-
-## 📜 Certifications
-
-- Internet of Things, NPTEL
-- PCB Design & Embedded Design, Altium
-
-<!-- TODO: add certificate links or credential IDs -->
-
----
-
-## 📖 Lab Notebook (currently learning)
-
-- [ ] Advanced embedded firmware: peripherals, interrupts, timers
-- [ ] Wireless communication protocols
-- [ ] VLSI design fundamentals
-- [ ] Software development practices and version control
-- [x] PCB design in Altium and KiCad
-- [x] NPTEL Internet of Things
-
----
-
-## ✍️ Blog & Technical Notes
-🚧 *Coming soon. Write-ups on what I build and learn.*
-
----
-
-## 📡 Connect With Me
-
-[![Email](https://img.shields.io/badge/seenivasmaya@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seenivasmaya@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seenivasa-maya-k-813217355/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2F6B4F?style=for-the-badge&logo=githubpages&logoColor=white)](https://seenivasmaya.github.io/)
-
-📍 Tirunelveli, Tamil Nadu, India
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seenivasmaya&show_icons=true&bg_color=F4F7EC&title_color=2F6B4F&text_color=3B3B3B&icon_color=C77B30&border_color=C9D4BC" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seenivasmaya&layout=compact&bg_color=F4F7EC&title_color=2F6B4F&text_color=3B3B3B&border_color=C9D4BC" />
-</p>
-
-<p align="center"><i>Engineering ideas into practical solutions.</i></p>
+</div>
