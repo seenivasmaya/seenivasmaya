@@ -20,15 +20,32 @@ I enjoy designing circuits, programming microcontrollers, developing IoT applica
 
 ## Technical Skills
 
-**Programming:** C, Embedded C, Python
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python" />
+</p>
 
-**Microcontrollers:** Arduino, ESP32, STM32
+### Embedded Systems
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+</p>
 
-**Hardware & PCB:** KiCad, Altium Designer, Proteus
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,matlab" />
+</p>
 
-**Development Tools:** Arduino IDE, STM32CubeIDE, VS Code
+### Hardware & PCB Design
 
-**Engineering Software:** MATLAB
+![KiCad](https://img.shields.io/badge/KiCad-PCB%20Design-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![Altium](https://img.shields.io/badge/Altium%20Designer-PCB%20Design-A5915F?style=for-the-badge)
+![Proteus](https://img.shields.io/badge/Proteus-Circuit%20Simulation-0078D4?style=for-the-badge)
+
+### Microcontrollers
+
+![ESP32](https://img.shields.io/badge/ESP32-Microcontroller-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-ARM%20MCU-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-Embedded%20Development-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ## Featured Projects
 
@@ -65,4 +82,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--> 
