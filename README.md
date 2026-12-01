@@ -66,7 +66,23 @@ I enjoy designing circuits, programming microcontrollers, developing IoT applica
 - Email: [Add your professional email]
 
 ---
+## GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=seenivasmaya&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+## Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seenivasmaya&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+## Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=seenivasmaya&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 *Engineering ideas into practical solutions.*
 
 <!--
